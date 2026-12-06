@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 9 — Westpain: gemelo digital de España y E-MPRESAS IA
+## Iteración 10 — Westpain sandbox y Ecovivero IA de AgroCircus
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -100,6 +100,14 @@ El propósito expresado por el autor es que los españoles puedan participar en 
 El gemelo digital y el entorno de juego permiten explorar posibilidades antes de intervenir en la economía real. La activación de negocios, adquisición de activos o participaciones y contratación de servicios reales deben distinguirse de las acciones simuladas. La propiedad efectiva depende de los instrumentos jurídicos correspondientes, no de una recompensa virtual. No se presupone rentabilidad ni se define todavía una estructura societaria o financiera concreta.
 
 La representación territorial es una interfaz cultural y económica, no una pretensión de reproducir exhaustivamente España ni de recopilar datos personales de sus habitantes. El alcance geográfico, las fuentes cartográficas, la fidelidad del gemelo y la integración técnica quedan pendientes de definición por el autor.
+
+## Ecovivero IA de AgroCircus: del sandbox al mundo
+
+Westpain es un sandbox: su gemelo digital de España permite explorar, jugar, aprender y experimentar con ideas empresariales en un entorno simulado y separado de las operaciones reales. El usuario puede extraer las buenas ideas y llevarlas al mundo mediante el Ecovivero IA de AgroCircus.
+
+El Ecovivero IA actúa conceptualmente como puente entre imaginación y materialización. La metáfora del vivero conecta el cultivo de naturaleza con el cultivo de proyectos y empresas. Como propuesta de desarrollo, una idea puede pasar por documentación, evaluación, prototipado, coordinación de recursos humanos y agénticos, validación y activación real. Estas fases no constituyen todavía un procedimiento aprobado por el autor.
+
+La salida del sandbox es voluntaria y explícita: experimentar no equivale a constituir una empresa, invertir, contratar o ejecutar operaciones externas. Las acciones reales requieren sus correspondientes permisos, recursos y comprobaciones. La documentación viva puede acompañar la transición y mostrar cómo una idea del mundo de plastilina se convierte en valor tangible. El Ecovivero IA pertenece a AgroCircus; Westpain conserva su identidad de fanzine digital metamórfico y sandbox de Agntia.
 
 ## Integración pedagógica y audiovisual
 
