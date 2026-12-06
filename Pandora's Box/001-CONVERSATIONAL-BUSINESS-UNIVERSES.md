@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 15 — Libertad de interacción: Westpain, interfaces convencionales y conversación
+## Iteración 16 — Consolidación profunda y registro de fuentes
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -142,6 +142,10 @@ La recomendación pedagógica de Westpain no implica que sea obligatorio para ap
 ## Integración pedagógica y audiovisual
 
 Cada intervención real puede generar una explicación breve, una visualización sistémica, un ejemplo de código y una evidencia de lo ocurrido. Los shorts introducen el concepto; los episodios largos muestran su materialización; los ejercicios interactivos permiten experimentar con variantes y comprobar hipótesis. Así el universo empresarial funciona simultáneamente como realidad productiva, documentación viva y escuela de pensamiento sistémico y crítico.
+
+## Dossier ampliado
+
+El desarrollo extenso de esta sección, con 14 apartados y 16 aportaciones literales del autor, se conserva en [002-INTELBESTIAL-WESTPAIN-DOSSIER.md](002-INTELBESTIAL-WESTPAIN-DOSSIER.md). Este documento mantiene la síntesis acumulativa y el dossier desarrolla sus relaciones y ejemplos sin convertirlos en decisiones técnicas.
 
 ## Iteración y mantenimiento
 
