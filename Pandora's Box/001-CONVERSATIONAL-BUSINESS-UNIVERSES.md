@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 10 — Westpain sandbox y Ecovivero IA de AgroCircus
+## Iteración 11 — Ecovivero IA como ecosistema físico productivo y recreativo
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -108,6 +108,14 @@ Westpain es un sandbox: su gemelo digital de España permite explorar, jugar, ap
 El Ecovivero IA actúa conceptualmente como puente entre imaginación y materialización. La metáfora del vivero conecta el cultivo de naturaleza con el cultivo de proyectos y empresas. Como propuesta de desarrollo, una idea puede pasar por documentación, evaluación, prototipado, coordinación de recursos humanos y agénticos, validación y activación real. Estas fases no constituyen todavía un procedimiento aprobado por el autor.
 
 La salida del sandbox es voluntaria y explícita: experimentar no equivale a constituir una empresa, invertir, contratar o ejecutar operaciones externas. Las acciones reales requieren sus correspondientes permisos, recursos y comprobaciones. La documentación viva puede acompañar la transición y mostrar cómo una idea del mundo de plastilina se convierte en valor tangible. El Ecovivero IA pertenece a AgroCircus; Westpain conserva su identidad de fanzine digital metamórfico y sandbox de Agntia.
+
+## Ecovivero IA: cultivar múltiples formas de riqueza
+
+El Ecovivero IA no se limita a incubar empresas digitales. El autor amplía explícitamente su alcance: cultiva energía, fabrica materiales de construcción, cría y cuida animales e insectos, cultiva flores y comida, y crea parques, barbacoas y otros espacios de convivencia y ocio.
+
+Esta diversidad conecta producción energética, fabricación circular, biodiversidad, agricultura, infraestructura, recreación y creación empresarial. Como posibles relaciones sistémicas, la energía renovable puede alimentar talleres y computación; los materiales recuperados pueden servir para fabricar elementos constructivos cuando cumplan los requisitos técnicos; los insectos polinizadores pueden favorecer los cultivos; los alimentos pueden abastecer encuentros comunitarios; los parques y barbacoas pueden convertirse en espacios de aprendizaje y convivencia. Son ejemplos de articulación, no diseños técnicos aprobados.
+
+El Ecovivero es una realidad física además de empresarial: un lugar donde la dimensión animal, sensorial, social y lúdica de Intelbestial convive con la inteligencia aumentada y la infraestructura tecnológica. Westpain permite imaginar y experimentar; AgroCircus permite materializar proyectos; la documentación viva devuelve las experiencias al fanzine. La producción, el cuidado de animales, la fabricación, la energía y las actividades recreativas requieren sus respectivas condiciones de seguridad, bienestar y sostenibilidad.
 
 ## Integración pedagógica y audiovisual
 
