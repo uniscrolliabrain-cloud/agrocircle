@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 14 — Westpain como mundo digital de ayuda, soporte y ventas de Agntia
+## Iteración 15 — Libertad de interacción: Westpain, interfaces convencionales y conversación
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -128,6 +128,16 @@ El autor aclara que Westpain es también la ayuda, los tickets y la plataforma d
 Como posibles manifestaciones de esta visión, los tutoriales cortos e interactivos y los avatares pueden constituir el centro de ayuda; los asistentes pueden gestionar solicitudes de soporte y tickets reales; los espacios comerciales pueden presentar productos, servicios y demostraciones; el sandbox permite experimentar antes de contratar o materializar soluciones. La organización concreta de espacios, personajes y flujos queda abierta al diseño del autor.
 
 El aislamiento del sandbox debe distinguirse de las funciones empresariales conectadas: un ticket real, una compra o una operación externa son acciones explícitas y autorizadas, no consecuencias automáticas del juego. La capa de edutainment puede convivir con interfaces profesionales sobrias cuando se necesiten. El mundo digital es una forma de acceder a la empresa, aprender a utilizar sus productos, obtener ayuda y descubrir o contratar sus servicios.
+
+## Tres modalidades de interacción elegidas libremente
+
+El autor aclara que Westpain es una forma opcional de utilizar el software de Agntia, especialmente recomendada para aprender. Los clientes también pueden utilizar interfaces convencionales o manejar el software hablando con la IA. No se obliga a nadie a jugar ni se restringe a cada cliente a una modalidad fija. El propio autor alterna entre modalidades según el momento y la actividad.
+
+Las tres modalidades son: (1) Westpain, mundo digital inmersivo, cómico y gamificado, con tutoriales, ayuda, tickets, ventas y experiencias de aprendizaje; (2) interfaces normales y profesionales del software empresarial; (3) interacción conversacional con la IA, mediante texto o voz como posibilidades de diseño. Son distintas experiencias de acceso al software, no tres negocios independientes.
+
+Como principio arquitectónico propuesto, las modalidades deberían compartir los datos, permisos, memoria, procesos y estado operativo que correspondan, permitiendo cambiar de una a otra sin perder continuidad. La equivalencia funcional se refiere a las capacidades empresariales subyacentes, sin exigir que todas las acciones tengan idéntica presentación en cada interfaz. El sandbox de Westpain conserva su aislamiento respecto de operaciones reales; las acciones conectadas requieren autorización explícita.
+
+La recomendación pedagógica de Westpain no implica que sea obligatorio para aprender ni que las interfaces convencionales sean inferiores. La elección pertenece al usuario y puede cambiar durante una misma sesión. El diseño técnico de la interoperabilidad queda pendiente de especificación y validación.
 
 ## Integración pedagógica y audiovisual
 
