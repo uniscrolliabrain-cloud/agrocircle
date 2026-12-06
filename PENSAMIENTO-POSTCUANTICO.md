@@ -79,3 +79,43 @@ En la imagen, somos también el foco de atención. El encuentro entre estímulos
 Propuesta editorial: utilizar el diábolo como operador compositivo del idioma, no como símbolo obligatorio. Sus elementos pueden expresar escala, centro, frontera, orientación, foco, reflejo, intercambio, contraste, transformación y huella. Una secuencia interactiva puede permitir desplazar el foco, cambiar la escala fractal, alterar colores, observar cruces de espirales, congelar una instantánea y dejarla arder en partículas. Cada participante puede interpretar, modificar o rechazar la imagen. Una aplicación futura debe distinguir simulación artística, modelos cognitivos y datos científicos. No presentar colores o animaciones como mediciones reales de la salud, el aura o la personalidad.
 
 La cosmología visual no reemplaza el método crítico del proyecto: lo acompaña como una obra artística que hace pensables relaciones difíciles de expresar mediante lenguaje ordinario.
+
+
+### 15. Geometría sagrada, geometrías positivas y transducción de teorías en frameworks de aprendizaje
+Aportación del autor, 6 de diciembre de 2026:
+> y usa lo de la geometria sagrada y la figura geometrica de la que propone donald hoffman que es tecnologia ecuacional fundamental del mundo fisico, es decir coge teorias y las interpreta para su beneficio y lo convierte en frameworks de aprendizaje
+
+#### 15.1. Principio de apropiación creativa y crítica
+El proyecto no necesita adoptar una ontología única. Estudia teorías científicas, filosóficas, matemáticas, religiosas y artísticas; identifica sus estructuras, operaciones, relaciones e imágenes; las reinterpreta y convierte en herramientas de aprendizaje. Denominamos provisionalmente transducción pedagógica a esta operación. El valor de un framework derivado se evalúa por sus resultados pedagógicos, no por una supuesta demostración de la cosmovisión original. Respetar autoría, procedencia y licencias; no presentar reinterpretaciones como conclusiones de los investigadores citados.
+
+#### 15.2. Donald Hoffman y las geometrías positivas
+Referencia primaria: Donald D. Hoffman, Chetan Prakash y Robert Prentner, Fusions of Consciousness, Entropy 25(1), 129 (2023), https://doi.org/10.3390/e25010129 ; texto abierto: https://pmc.ncbi.nlm.nih.gov/articles/PMC9858210/ .
+El referente geométrico probable es el amplituedro, introducido por Nima Arkani-Hamed y Jaroslav Trnka, The Amplituhedron, https://arxiv.org/abs/1312.2007 . Permite expresar determinadas amplitudes de dispersión mediante geometría positiva en un marco físico específico. Las permutaciones decoradas y el Grassmanniano positivo forman parte del repertorio matemático pertinente. Hoffman y colaboradores investigan una conexión desde redes de agentes conscientes y dinámicas markovianas hacia permutaciones decoradas y geometrías positivas. Su propuesta de una realidad fundamental de agentes conscientes y su correspondencia con partículas son hipótesis, no un resultado establecido de la física. No identificar el diábolo fractal con el amplituedro ni atribuir su invención a Hoffman. La expresión del autor «tecnología ecuacional fundamental» se conserva como intuición de diseño: las ecuaciones y relaciones pueden convertirse en mecanismos operables de representación y aprendizaje.
+
+#### 15.3. Geometría sagrada como biblioteca cultural
+Círculos, vesica piscis, flor de la vida, mandalas, sólidos platónicos, simetrías, espirales, teselaciones y figuras fractales forman un repertorio gráfico abierto. Separar propiedades matemáticas comprobables, historia y atribución cultural, interpretaciones espirituales y nueva autopoética. No afirmar poderes curativos, frecuencias universales ni equivalencia entre geometría ritual y física de partículas. Investigar cómo las formas ayudan a visualizar composición, límite, escala, complementariedad, recurrencia, transformación y redes. La geometría sagrada puede dialogar con el diábolo fractal sin constituir un canon.
+
+#### 15.4. Pipeline de transformación en frameworks
+1. Recuperar la fuente primaria y su contexto; registrar autores, fecha y versión.
+2. Descomponer la teoría en conceptos, axiomas, ecuaciones, operadores, relaciones, predicciones y límites.
+3. Etiquetar cada elemento: resultado formal, evidencia empírica, hipótesis, tradición simbólica o metáfora.
+4. Abstraer la estructura transferible, explicitando dónde termina la analogía.
+5. Traducirla al idioma escrito y visual postcuántico, con operadores, geometrías y escenas.
+6. Implementar una simulación o ejercicio de aprendizaje manipulable, con objetivos, reglas, retroalimentación y contralecturas.
+7. Evaluar comprensión y transferencia con tareas nuevas; registrar fallos y alternativas.
+8. Versionar el framework, permitir bifurcaciones y conservar siempre el vínculo con la fuente.
+
+#### 15.5. Primer catálogo de frameworks propuestos
+- Geometría de la perspectiva: inspirada en las teorías de interfaz perceptiva de Hoffman; comparar mapas parciales de una misma situación y detectar qué omite cada interfaz.
+- Agentes y transiciones: usar cadenas de Markov sencillas como modelos probabilísticos de transición entre estados de un juego, no como prueba de conciencia artificial ni diagnóstico psicológico. Manipular probabilidades, comprobar sumas unitarias y observar resultados repetidos.
+- Proyección geométrica: construir ejercicios de proyección de objetos multidimensionales a representaciones más simples; explicar pérdida de información y límites de inferencia. Estudiar el amplituedro auténtico en un módulo matemático separado de las analogías artísticas.
+- Geometría compositiva: construir mandalas, teselaciones y simetrías, identificar reglas e invariantes y distinguir propiedades exactas de interpretaciones culturales.
+- Fractal de patrones: explorar un bucle de comportamiento a escala personal, grupal e institucional; buscar diferencias causales en vez de asumir autosimilitud.
+- Diábolo de atención: mover el foco, cambiar escala, producir una instantánea y observar cómo distintos mapas condicionan decisiones; comparar percepciones sin afirmar que el foco materializa el mundo.
+- Sombra y luz sistémicas: modelar beneficios, costes y consecuencias de un patrón bajo diferentes contextos, evitando categorías morales fijas.
+
+#### 15.6. Contrato de un framework y rol de IA
+Cada ficha incluye id, versión, fuente, estatus epistémico, conceptos originales, transformación autopoética, objetivo de aprendizaje, operadores, representación gráfica, reglas o ecuaciones, ejercicio, criterios de evaluación, límites, riesgos y alternativas. La IA propone nuevas asociaciones, verifica consistencia formal cuando sea posible, genera contraejemplos y adapta ejercicios. El usuario elige interpretación y puede corregir la propuesta. No confundir una ecuación implementada con validación científica de su analogía. El resultado deseado es una biblioteca de tecnologías cognitivas modulares, no una colección de creencias.
+
+#### 15.7. Arquitectura pedagógica gamificada
+Tres modos conectados: biblioteca de fuentes y teorías; laboratorio manipulable de ecuaciones, geometrías y simulaciones; taller autopoético de reinterpretación y creación. El usuario puede partir de una figura, una pregunta humana o un texto, recorrer sus relaciones, aprender la matemática pertinente y producir un nuevo framework. El progreso se mide por capacidad de explicar, aplicar, cuestionar y transferir conceptos, no por adhesión doctrinal. Esta arquitectura es una propuesta de desarrollo, no software ya construido.
