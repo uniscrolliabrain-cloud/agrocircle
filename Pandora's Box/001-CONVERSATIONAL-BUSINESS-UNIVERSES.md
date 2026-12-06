@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 8 — Intelbestial y Westpain: fanzine digital metamórfico
+## Iteración 9 — Westpain: gemelo digital de España y E-MPRESAS IA
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -90,6 +90,16 @@ Su dirección artística incluye videojuegos simples y atractivos, avatares parl
 Westpain conecta el arte psicolingüístico de Intelbestial, la gamificación, la autopoetización, la documentación viva y el aprendizaje mediante código y ejemplos de pensamiento sistémico y crítico. Puede presentar universos empresariales reales mediante experiencias narrativas, tutoriales y juegos, distinguiendo siempre simulación y operación real. Delfos IA y Biblios IA son experiencias conversacionales relacionadas, sin imponer todavía una arquitectura de producto definitiva.
 
 El autor considera que las tecnologías componentes son maduras y afirma tener en mente cómo conectarlas. Como hipótesis de implementación, pueden combinarse motores de videojuegos, renderizado estilizado, animación de personajes, síntesis de voz, sincronización labial, asistentes conversacionales y tutoriales interactivos. Esta enumeración es una propuesta documental, no una selección de stack aprobada ni una integración ya verificada. La dificultad se concentra en la composición, coherencia artística, latencia, continuidad narrativa y coordinación de componentes.
+
+## Westpain como gemelo digital de España y E-MPRESAS IA
+
+Westpain representa España mediante un gemelo digital de estética de plastilina, coherente con su identidad de fanzine metamórfico, sus videojuegos sencillos, avatares parlantes y animación de apariencia stop motion. El territorio, su cultura y sus actividades económicas constituyen materia de exploración artística y educativa.
+
+El propósito expresado por el autor es que los españoles puedan participar en este universo y ser dueños de E-MPRESAS IA. La denominación E-MPRESAS IA se conserva literalmente como concepto propio. La experiencia puede conectar descubrimiento, formación, simulación empresarial, creación de software, automatización, comercialización y propiedad de empresas reales.
+
+El gemelo digital y el entorno de juego permiten explorar posibilidades antes de intervenir en la economía real. La activación de negocios, adquisición de activos o participaciones y contratación de servicios reales deben distinguirse de las acciones simuladas. La propiedad efectiva depende de los instrumentos jurídicos correspondientes, no de una recompensa virtual. No se presupone rentabilidad ni se define todavía una estructura societaria o financiera concreta.
+
+La representación territorial es una interfaz cultural y económica, no una pretensión de reproducir exhaustivamente España ni de recopilar datos personales de sus habitantes. El alcance geográfico, las fuentes cartográficas, la fidelidad del gemelo y la integración técnica quedan pendientes de definición por el autor.
 
 ## Integración pedagógica y audiovisual
 
