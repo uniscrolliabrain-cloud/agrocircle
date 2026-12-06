@@ -1,6 +1,6 @@
 # Universos empresariales conversacionales y documentación viva
 
-## Iteración 2 — Concepto integrado y alfabetización sistémica
+## Iteración 3 — Edutainment, pensamiento sistémico y arte psicolingüístico
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -35,13 +35,17 @@ El código real de los proyectos es material pedagógico, no solamente una herra
 
 Ejemplo: una comunidad produce energía solar; el algoritmo decide si existe excedente para ejecutar un trabajo de IA. La explicación conecta recursos físicos, prioridades humanas, restricciones, decisiones, evidencia y consecuencias. El código debe poder contrastarse con el comportamiento observado. Los errores y correcciones también forman parte de la documentación educativa.
 
-## Metalenguaje postcuántico — hipótesis de investigación
+## Metalenguaje postcuántico — arte psicolingüístico
 
-Crear un metalenguaje que conecte conversación humana, conocimiento estructurado, código, agentes, operaciones empresariales y evidencias del mundo físico. Una misma representación debería permitir explicar un sistema a una persona, simularlo, traducirlo a implementaciones ejecutables y auditar sus resultados.
+El metalenguaje postcuántico es ante todo una propuesta artística y metafórica, no una teoría científica ni una especificación de ingeniería. Se nutre del generalismo de la mente humana y de la capacidad combinatoria y asociativa de los algoritmos. Su libertad expresiva permite cruzar lenguajes de programación, biología, psicología, física, economía, arquitectura y arte sin exigir equivalencia científica entre ellos.
 
-Propuesta inicial de primitivas: entidad, relación, recurso, intención, hipótesis, restricción, invariante, autorización, intervención, transición de estado, evidencia, resultado y valor. Las representaciones pueden tener vistas narrativas, visuales, declarativas y ejecutables. Separar hechos observados, hipótesis, decisiones y resultados; conservar procedencia y versiones.
+El código es también un repertorio de metáforas: un grafo puede representar relaciones humanas o empresariales; una función, una transformación; un invariante, un valor que se desea preservar. Estas analogías son recursos creativos para pensar, comunicar y explorar, no afirmaciones sobre el funcionamiento literal del cerebro. El término postcuántico designa aquí un horizonte cultural y expresivo, sin requerir computación cuántica ni aprobación científica de la obra artística.
 
-La dimensión postcuántica tiene dos planos distintos: el conceptual, como investigación de un metalenguaje para una época de IA y computación cuántica, y el técnico, como protección criptográfica de identidades, comunicaciones y evidencias mediante estándares postcuánticos, agilidad criptográfica y migraciones verificables. El lenguaje por sí mismo no proporciona seguridad postcuántica ni implica computación cuántica. Su semántica y arquitectura concretas quedan abiertas a desarrollo y validación.
+El generalismo humano permite saltar entre dominios, reconocer semejanzas, imaginar mundos y combinar ideas heterogéneas. Los algoritmos amplían ese espacio de combinaciones y representaciones. La conversación entre ambos genera nuevas metáforas, mapas, narrativas y posibles intervenciones materiales.
+
+La libertad artística convive con el rigor operativo: cuando una metáfora se convierte en una afirmación factual, un algoritmo ejecutable o una intervención real, se aplican los criterios de comprobación propios de ese ámbito. La criptografía postcuántica, si se incorpora a la infraestructura, es una línea técnica independiente y no una condición definitoria del metalenguaje artístico.
+
+La obra puede adoptar formas narrativas, audiovisuales, visuales, interactivas y computacionales. No necesita convertirse en una gramática formal cerrada. Su finalidad es ampliar la capacidad expresiva, la imaginación y las perspectivas desde las que comprendemos sistemas complejos.
 
 ## Integración pedagógica y audiovisual
 
