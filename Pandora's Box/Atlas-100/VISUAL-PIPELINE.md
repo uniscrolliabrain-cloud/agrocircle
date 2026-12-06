@@ -1,0 +1,3 @@
+# Pipeline visual Atlas-100
+
+100 prompts, diez manifiestos de diez imágenes en tools/image-pipeline/jobs/atlas-01.json a atlas-10.json. Modelo configurado en el workflow original: openai/gpt-image-2 por OpenRouter. Referencia: https://github.com/uniscrolliabrain-cloud/agente/blob/main/.github/workflows/generate-editorial-images.yml . El script original escribe WebP en assets/generated; cada entrada incluye target para la futura fase de recogida. Adaptar workflow y recolector en agrocircle, validar credencial del repositorio y presupuesto, ejecutar dry run y piloto de una imagen antes de los lotes. No se ha activado generación ni se han creado imágenes. Títulos y dirección artística provisionales; revisar legibilidad y coherencia con ONEPAGER.md y FUNDACION.md.
