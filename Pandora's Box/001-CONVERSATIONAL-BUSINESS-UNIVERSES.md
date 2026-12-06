@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 11 — Ecovivero IA como ecosistema físico productivo y recreativo
+## Iteración 12 — Ecovivero IA: mundo digital primero, materialización opcional
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -101,21 +101,19 @@ El gemelo digital y el entorno de juego permiten explorar posibilidades antes de
 
 La representación territorial es una interfaz cultural y económica, no una pretensión de reproducir exhaustivamente España ni de recopilar datos personales de sus habitantes. El alcance geográfico, las fuentes cartográficas, la fidelidad del gemelo y la integración técnica quedan pendientes de definición por el autor.
 
-## Ecovivero IA de AgroCircus: del sandbox al mundo
+## Ecovivero IA de AgroCircus: mundo digital primero
 
-Westpain es un sandbox: su gemelo digital de España permite explorar, jugar, aprender y experimentar con ideas empresariales en un entorno simulado y separado de las operaciones reales. El usuario puede extraer las buenas ideas y llevarlas al mundo mediante el Ecovivero IA de AgroCircus.
+El autor aclara que el Ecovivero IA nace como un mundo digital al estilo de Los Sims, dentro del universo de Westpain. Inicialmente no tiene emplazamiento físico, terreno ni instalaciones reales. Es un entorno de juego, simulación, creatividad y aprendizaje, con estética de plastilina.
 
-El Ecovivero IA actúa conceptualmente como puente entre imaginación y materialización. La metáfora del vivero conecta el cultivo de naturaleza con el cultivo de proyectos y empresas. Como propuesta de desarrollo, una idea puede pasar por documentación, evaluación, prototipado, coordinación de recursos humanos y agénticos, validación y activación real. Estas fases no constituyen todavía un procedimiento aprobado por el autor.
+En el Ecovivero digital se cultiva energía, se fabrican materiales de construcción, se crían y cuidan animales e insectos, se cultivan flores y alimentos, se construyen parques y se organizan barbacoas y otras actividades. También pueden germinar ideas de E-MPRESAS IA. Todas estas actividades son inicialmente virtuales. La diversidad de sistemas permite experimentar con sus relaciones, recursos y dependencias, sin exigir que el jugador emprenda un proyecto real.
 
-La salida del sandbox es voluntaria y explícita: experimentar no equivale a constituir una empresa, invertir, contratar o ejecutar operaciones externas. Las acciones reales requieren sus correspondientes permisos, recursos y comprobaciones. La documentación viva puede acompañar la transición y mostrar cómo una idea del mundo de plastilina se convierte en valor tangible. El Ecovivero IA pertenece a AgroCircus; Westpain conserva su identidad de fanzine digital metamórfico y sandbox de Agntia.
+Como ejemplos de juego, la energía puede alimentar talleres simulados, los materiales recuperados pueden servir para construir, los insectos pueden favorecer cultivos y los alimentos pueden abastecer encuentros comunitarios virtuales. El grado de fidelidad de estas simulaciones queda abierto.
 
-## Ecovivero IA: cultivar múltiples formas de riqueza
+## Salida opcional del sandbox
 
-El Ecovivero IA no se limita a incubar empresas digitales. El autor amplía explícitamente su alcance: cultiva energía, fabrica materiales de construcción, cría y cuida animales e insectos, cultiva flores y comida, y crea parques, barbacoas y otros espacios de convivencia y ocio.
+Westpain es el sandbox y el Ecovivero IA de AgroCircus permite desarrollar ideas que, si el usuario lo desea, pueden salir al mundo real. La materialización física o empresarial es una posibilidad posterior, no un requisito ni el estado inicial del proyecto. La salida requiere decisiones explícitas y las comprobaciones y permisos propios de cada actividad real. La documentación viva puede registrar esa transición cuando efectivamente ocurra.
 
-Esta diversidad conecta producción energética, fabricación circular, biodiversidad, agricultura, infraestructura, recreación y creación empresarial. Como posibles relaciones sistémicas, la energía renovable puede alimentar talleres y computación; los materiales recuperados pueden servir para fabricar elementos constructivos cuando cumplan los requisitos técnicos; los insectos polinizadores pueden favorecer los cultivos; los alimentos pueden abastecer encuentros comunitarios; los parques y barbacoas pueden convertirse en espacios de aprendizaje y convivencia. Son ejemplos de articulación, no diseños técnicos aprobados.
-
-El Ecovivero es una realidad física además de empresarial: un lugar donde la dimensión animal, sensorial, social y lúdica de Intelbestial convive con la inteligencia aumentada y la infraestructura tecnológica. Westpain permite imaginar y experimentar; AgroCircus permite materializar proyectos; la documentación viva devuelve las experiencias al fanzine. La producción, el cuidado de animales, la fabricación, la energía y las actividades recreativas requieren sus respectivas condiciones de seguridad, bienestar y sostenibilidad.
+Esta aclaración sustituye la interpretación anterior de que el Ecovivero comienza siendo una infraestructura física productiva. Los conceptos de energía, materiales, animales, insectos, flores, comida, parques y barbacoas se conservan íntegramente como capacidades del mundo digital y posibles ámbitos de materialización futura.
 
 ## Integración pedagógica y audiovisual
 
