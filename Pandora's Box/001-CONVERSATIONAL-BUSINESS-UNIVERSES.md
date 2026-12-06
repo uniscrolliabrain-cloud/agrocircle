@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 5 — Intelbestial
+## Iteración 6 — Intelbestial: animalidad y ultrainteligencia
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -13,6 +13,14 @@ El autor denomina Intelbestial a esta práctica creativa, en la que gamifica y a
 Intelbestial integra la conversación, el pensamiento sistémico y crítico, el código como recurso expresivo, la creación de universos empresariales reales y su documentación audiovisual viva. Su dimensión artística no requiere validación científica. Sus manifestaciones materiales conservan sus propios criterios de rigor y utilidad.
 
 La denominación queda abierta a evolución por el autor: no se presupone que constituya una empresa, una marca registrada, una teoría científica o una metodología formal.
+
+## Animalidad y ultrainteligencia
+
+El autor explica el nombre Intelbestial por la exploración de lo animal y la ultrainteligencia. Esta polaridad es materia artística, no una jerarquía científica ni una afirmación de que exista una ultrainteligencia tecnológica ya alcanzada.
+
+Lo animal abre un espacio de exploración corporal, instintiva, sensorial, emocional, vital y lúdica. La ultrainteligencia abre un horizonte imaginativo de capacidades cognitivas y creativas ampliadas por algoritmos. Intelbestial explora su convivencia mediante metáforas, juego, autopoetización e intervenciones reales.
+
+Como posible lectura creativa, una infraestructura empresarial altamente sofisticada puede liberar atención para cultivar, jugar, practicar deporte y compartir experiencias humanas. La tecnología no tiene por qué sustituir la dimensión animal de la existencia. Esta interpretación permanece abierta a la evolución artística del autor.
 
 ## Cadena de materialización
 
