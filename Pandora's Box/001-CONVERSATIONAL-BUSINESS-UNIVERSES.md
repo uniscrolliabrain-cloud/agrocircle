@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 13 — Westpain: definición central del videojuego
+## Iteración 14 — Westpain como mundo digital de ayuda, soporte y ventas de Agntia
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -120,6 +120,14 @@ Como ejemplos de juego, la energía puede alimentar talleres simulados, los mate
 Westpain es el sandbox y el Ecovivero IA de AgroCircus permite desarrollar ideas que, si el usuario lo desea, pueden salir al mundo real. La materialización física o empresarial es una posibilidad posterior, no un requisito ni el estado inicial del proyecto. La salida requiere decisiones explícitas y las comprobaciones y permisos propios de cada actividad real. La documentación viva puede registrar esa transición cuando efectivamente ocurra.
 
 Esta aclaración sustituye la interpretación anterior de que el Ecovivero comienza siendo una infraestructura física productiva. Los conceptos de energía, materiales, animales, insectos, flores, comida, parques y barbacoas se conservan íntegramente como capacidades del mundo digital y posibles ámbitos de materialización futura.
+
+## Westpain como interfaz empresarial de Agntia
+
+El autor aclara que Westpain es también la ayuda, los tickets y la plataforma de ventas de su empresa. Es un mundo digital que integra funciones empresariales reales dentro de una experiencia de videojuego y edutainment cómico. No es un producto de entretenimiento desconectado de la actividad comercial de Agntia.
+
+Como posibles manifestaciones de esta visión, los tutoriales cortos e interactivos y los avatares pueden constituir el centro de ayuda; los asistentes pueden gestionar solicitudes de soporte y tickets reales; los espacios comerciales pueden presentar productos, servicios y demostraciones; el sandbox permite experimentar antes de contratar o materializar soluciones. La organización concreta de espacios, personajes y flujos queda abierta al diseño del autor.
+
+El aislamiento del sandbox debe distinguirse de las funciones empresariales conectadas: un ticket real, una compra o una operación externa son acciones explícitas y autorizadas, no consecuencias automáticas del juego. La capa de edutainment puede convivir con interfaces profesionales sobrias cuando se necesiten. El mundo digital es una forma de acceder a la empresa, aprender a utilizar sus productos, obtener ayuda y descubrir o contratar sus servicios.
 
 ## Integración pedagógica y audiovisual
 
