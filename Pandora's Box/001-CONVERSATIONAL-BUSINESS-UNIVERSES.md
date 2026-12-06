@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 7 — Intelbestial: Delfos IA, Akasha y Biblios IA
+## Iteración 8 — Intelbestial y Westpain: fanzine digital metamórfico
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -80,6 +80,16 @@ Maitreya y Kassandra son dos asistentes IA archivadores y bibliotecarios. Ayudan
 La experiencia existe sencillamente para pasarlo bien trabajando. El usuario puede apagar la capa mitológica y gamificada cuando quiera y utilizar Biblios IA, un chat normal, serio y profesional. Como propuesta de diseño, ambos modos comparten capacidades de conversación, archivo y organización, y el cambio de modo conserva la continuidad del trabajo. La estética narrativa no debe condicionar los permisos, la exactitud de los archivos ni la libertad del usuario.
 
 Delfos IA es una manifestación de Intelbestial: gamifica y autopoetiza el trabajo intelectual sin exigir que el usuario adopte ninguna creencia ni participe en la ficción. Biblios IA conserva la utilidad de la biblioteca y los asistentes cuando se prefiere trabajar sin ornamentación narrativa.
+
+## Westpain — fanzine digital metamórfico de Agntia
+
+Westpain es el nombre cómico de un fanzine digital metamórfico de edutainment de la marca Agntia. Es una expresión cultural y audiovisual del nivel de edutainment que propone el autor. No se reduce a una academia, un videojuego único o un canal de vídeos. Puede cambiar de formato y registro según la experiencia.
+
+Su dirección artística incluye videojuegos simples y atractivos, avatares parlantes con estética de plastilina renderizada y apariencia de stop motion en vivo, y tutoriales short inmersivos e interactivos. Los personajes enseñan, acompañan y entretienen. La estética artesanal puede coexistir con generación y animación digital en tiempo real; no se presupone que se utilice plastilina física.
+
+Westpain conecta el arte psicolingüístico de Intelbestial, la gamificación, la autopoetización, la documentación viva y el aprendizaje mediante código y ejemplos de pensamiento sistémico y crítico. Puede presentar universos empresariales reales mediante experiencias narrativas, tutoriales y juegos, distinguiendo siempre simulación y operación real. Delfos IA y Biblios IA son experiencias conversacionales relacionadas, sin imponer todavía una arquitectura de producto definitiva.
+
+El autor considera que las tecnologías componentes son maduras y afirma tener en mente cómo conectarlas. Como hipótesis de implementación, pueden combinarse motores de videojuegos, renderizado estilizado, animación de personajes, síntesis de voz, sincronización labial, asistentes conversacionales y tutoriales interactivos. Esta enumeración es una propuesta documental, no una selección de stack aprobada ni una integración ya verificada. La dificultad se concentra en la composición, coherencia artística, latencia, continuidad narrativa y coordinación de componentes.
 
 ## Integración pedagógica y audiovisual
 
