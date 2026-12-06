@@ -117,3 +117,55 @@ Se preservan las formulaciones de esta parte del chat, incluidas sus erratas, co
 
 Este registro no sustituye la biopsia íntegra de prompts y respuestas. Es una selección literal de aportaciones conceptuales de la nueva sección, sin los mensajes de gestión documental.
 
+
+## 15. Arquitectura funcional de Westpain — iteración 17
+
+Propuesta derivada de la conversación, no especificación aprobada. Westpain debe entenderse simultáneamente como videojuego autónomo, medio cultural y puerta opcional a las funciones de Agntia. No se debe convertir el juego en un catálogo comercial obligatorio.
+
+### 15.1. Dominios de experiencia
+
+| Dominio | Experiencia | Resultado posible |
+|---|---|---|
+| Mundo | Explorar el clon de España en plastilina | Descubrimiento y diversión |
+| Edutainment | Shorts interactivos, avatares parlantes, humor | Comprensión de conceptos |
+| Sandbox | Construir, experimentar, gestionar recursos virtuales | Aprendizaje sin operaciones reales |
+| Ecovivero IA | Cultivar energía, materiales, biodiversidad, alimentos y proyectos virtuales | Ideas desarrolladas |
+| Ayuda | Descubrir cómo utilizar el software | Resolución autónoma de dudas |
+| Tickets | Solicitar asistencia sobre una incidencia real | Ticket trazable autorizado |
+| Ventas | Explorar y contratar productos de Agntia | Operación comercial explícita |
+| Materialización | Solicitar ayuda para llevar una idea fuera del juego | Proyecto real evaluable |
+| Documentación viva | Ver cómo evolucionan proyectos reales | Conocimiento, cultura y distribución |
+
+### 15.2. Recorridos independientes
+
+El jugador recreativo puede explorar y construir sin registrarse como empresario ni contratar servicios. El aprendiz puede descubrir una función mediante un avatar, practicarla con datos simulados y continuar en la interfaz profesional. El cliente puede entrar únicamente para resolver una duda, abrir un ticket o consultar una oferta. El emprendedor puede desarrollar una idea en el Ecovivero, exportar su descripción y solicitar ayuda para materializarla. El propietario puede utilizar el software convencional o conversacional sin entrar nunca al videojuego. Estos recorridos son ejemplos, no embudos obligatorios.
+
+### 15.3. Frontera entre simulación y realidad
+
+Propuesta de separación conceptual: estado de juego, borrador de proyecto, solicitud real, acción autorizada y resultado verificado. Un edificio de plastilina no representa propiedad inmobiliaria; una moneda simulada no equivale a dinero; un negocio virtual no constituye una sociedad; un ticket simulado no entra en soporte real. La salida del sandbox debe expresar qué se transfiere, a qué sistema, con qué autorización y qué efecto tendrá. Los datos de clientes reales no deben incorporarse automáticamente al entorno de juego.
+
+### 15.4. Continuidad entre interfaces
+
+Westpain, interfaz convencional y conversación son tres superficies de acceso. Una propuesta de integración coherente sería compartir identificadores de proyectos, contexto autorizado, estados de tickets y referencias documentales, manteniendo separado el estado lúdico. Ejemplo: aprender una función en Westpain, revisar su configuración en un panel y pedir a la IA que prepare un cambio. La interfaz no otorga permisos adicionales. La ejecución real debe utilizar las reglas de autorización de Agntia. Delfos y Biblios constituyen otra dimensión de elección: presentación mítica o sobria del trabajo conversacional, sin que se haya decidido su ubicación exacta en las tres superficies.
+
+### 15.5. Diseño editorial y pedagógico
+
+El tutorial short puede organizarse como escena breve: situación reconocible, intervención del avatar, acción del jugador, consecuencia visible y explicación opcional mediante código. Un ejemplo sobre energía puede mostrar generación virtual, consumo de un taller y una restricción de capacidad. El objetivo no es memorizar sintaxis, sino reconocer relaciones y comprobar consecuencias. El humor y la estética artesanal deben conservar valor independiente de la lección. Los episodios documentales sobre proyectos reales deben etiquetar hechos, simulaciones y planes.
+
+### 15.6. Criterios de coherencia para futuros diseños
+
+- El mundo digital existe primero; no depende de adquirir terrenos.
+- Westpain es un videojuego tipo Los Sims y no únicamente una interfaz de ventas.
+- La estética de plastilina y el humor son elementos centrales de identidad.
+- El usuario elige jugar, trabajar en paneles o conversar.
+- Aprender jugando es recomendable, nunca obligatorio.
+- Las acciones reales requieren una transición explícita.
+- Intelbestial conserva su libertad artística; no se transforma en una teoría científica.
+- El Ecovivero conserva todas sus actividades virtuales, no solo las empresariales.
+- La documentación viva distingue resultados reales de posibilidades.
+- No se fija todavía motor, stack, modelo de negocio, cartografía ni mecánicas definitivas.
+
+### 15.7. Preguntas de diseño pendientes
+
+Cómo se representa España; qué escala tiene el mundo; cómo se construyen y animan avatares; qué actividades son simulaciones sencillas y cuáles requieren modelos detallados; cómo se enlazan tutoriales con funciones reales; cómo se separan sesiones y permisos; cómo se exportan ideas del Ecovivero; cómo se conectan tickets y ventas; cómo se mantiene continuidad entre interfaces; cómo se produce documentación audiovisual. El autor afirma tener en mente la integración tecnológica: estas preguntas se conservan para recoger su diseño, no para sustituirlo.
+
