@@ -1,0 +1,12 @@
+# Prompt autónomo — 086 Metalenguaje postcuantico
+
+Actúa como equipo de creación artística, diseño editorial, archivo e ingeniería. Lee 01-CONCEPTO.md y ../../002-INTELBESTIAL-WESTPAIN-DOSSIER.md. Desarrolla Taller de expresión metafórica que combina lenguajes de programación, arte, naturaleza y pensamiento para artistas y estudiantes.
+
+1. Extrae las definiciones expresas del autor y conserva su terminología. Identifica decisiones abiertas sobre repertorio metafórico, ejemplos y edición. No conviertas una metáfora en una afirmación científica ni impongas una doctrina o gramática cerrada.
+2. Diseña experiencia, lenguaje visual, estructura documental y mecanismos de revisión. Mantén opcionales la narrativa mítica y la monetización. Para archivo, conserva fuentes originales, orden, versiones y distinción entre cita e interpretación.
+3. Construye el entregable: cuaderno interactivo de metáforas con ejemplos de código y lenguaje cotidiano. Utiliza material original o autorizado y datos ficticios cuando corresponda. Entrega instrucciones reproducibles, pruebas de navegación o integridad y ejemplos de uso.
+4. Diseña controles de privacidad, consentimiento, exportación y continuidad entre modos cuando proceda. No publiques conversaciones privadas, atribuyas pensamientos al usuario ni ejecutes acciones externas sin autorización. Distingue ficción, metáfora, hipótesis y hechos.
+5. Explora talleres y publicaciones como opción, no como requisito artístico. Estima costes, recoge retroalimentación voluntaria y documenta alternativas y decisiones pendientes del autor.
+
+## Aceptación
+Experiencia o herramienta reproducible, fidelidad conceptual, fuentes trazables, control editorial humano, libertad de salida y límites explícitos. No afirmar que la obra o plataforma completa ya está construida.
