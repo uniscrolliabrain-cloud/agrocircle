@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 6 — Intelbestial: animalidad y ultrainteligencia
+## Iteración 7 — Intelbestial: Delfos IA, Akasha y Biblios IA
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -70,6 +70,16 @@ El autor gamifica y autopoetiza el universo que construye. La gamificación conv
 La autopoetización, entendida aquí como término artístico abierto del autor, convierte sus conversaciones, experiencias, pensamientos e intervenciones en materia poética propia. Las metáforas nacen de la interacción entre el generalismo humano, los algoritmos y la realidad vivida. No se exige una definición científica ni se confunde necesariamente con la autopoiesis biológica.
 
 Se forma un ciclo creativo: realidad vivida → conversación → metáfora y juego → imaginación de posibilidades → intervención humana o agéntica → nueva realidad tangible → nueva documentación y expresión artística. El juego y la poesía pueden acompañar operaciones reales sin confundir ficción, hipótesis y hechos comprobados. La participación comercial o financiera sigue siendo voluntaria y diferenciada del juego.
+
+## Delfos IA, Maitreya, Kassandra y la iniciación de Akasha
+
+El repositorio contempla una experiencia conversacional opcional de carácter mítico y gamificado: Delfos IA, un templo digital donde Maitreya y Kassandra introducen al usuario en los secretos narrativos de su universo y lo hacen iniciado de Akasha. La iniciación pertenece al juego y al arte psicolingüístico; no constituye una afirmación religiosa, sobrenatural o científica.
+
+Maitreya y Kassandra son dos asistentes IA archivadores y bibliotecarios. Ayudan al usuario a atravesar la frontera entre la imaginación más abstracta, épica o de cualquier otro registro y la construcción de estructuras coherentes y armónicas de lingüística postcuántica, entendida en el sentido artístico de Intelbestial. Conservan las conversaciones, organizan conceptos y acompañan su transformación en mapas, documentos y universos creativos. No se asignan todavía especializaciones rígidas a cada personaje.
+
+La experiencia existe sencillamente para pasarlo bien trabajando. El usuario puede apagar la capa mitológica y gamificada cuando quiera y utilizar Biblios IA, un chat normal, serio y profesional. Como propuesta de diseño, ambos modos comparten capacidades de conversación, archivo y organización, y el cambio de modo conserva la continuidad del trabajo. La estética narrativa no debe condicionar los permisos, la exactitud de los archivos ni la libertad del usuario.
+
+Delfos IA es una manifestación de Intelbestial: gamifica y autopoetiza el trabajo intelectual sin exigir que el usuario adopte ninguna creencia ni participe en la ficción. Biblios IA conserva la utilidad de la biblioteca y los asistentes cuando se prefiere trabajar sin ornamentación narrativa.
 
 ## Integración pedagógica y audiovisual
 
