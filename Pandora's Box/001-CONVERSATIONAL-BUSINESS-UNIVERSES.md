@@ -1,10 +1,18 @@
-# Universos empresariales conversacionales y documentación viva
+# Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 4 — Edutainment, arte psicolingüístico, gamificación y autopoetización
+## Iteración 5 — Intelbestial
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
 Una conversación humana o asistida por IA puede originar un universo de empresas, proyectos y productos interrelacionados. La conversación no es un guion ficticio: es el punto de partida de intervenciones humanas y agénticas que, secuencialmente, materializan realidades y valores tangibles en el mundo.
+
+## Intelbestial: denominación artística
+
+El autor denomina Intelbestial a esta práctica creativa, en la que gamifica y autopoetiza la realidad mediante el arte psicolingüístico y un metalenguaje postcuántico metafórico, nutrido del generalismo de la mente humana y los algoritmos.
+
+Intelbestial integra la conversación, el pensamiento sistémico y crítico, el código como recurso expresivo, la creación de universos empresariales reales y su documentación audiovisual viva. Su dimensión artística no requiere validación científica. Sus manifestaciones materiales conservan sus propios criterios de rigor y utilidad.
+
+La denominación queda abierta a evolución por el autor: no se presupone que constituya una empresa, una marca registrada, una teoría científica o una metodología formal.
 
 ## Cadena de materialización
 
