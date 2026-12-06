@@ -1,6 +1,6 @@
 # Universos empresariales conversacionales y documentación viva
 
-## Iteración 3 — Edutainment, pensamiento sistémico y arte psicolingüístico
+## Iteración 4 — Edutainment, arte psicolingüístico, gamificación y autopoetización
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -46,6 +46,14 @@ El generalismo humano permite saltar entre dominios, reconocer semejanzas, imagi
 La libertad artística convive con el rigor operativo: cuando una metáfora se convierte en una afirmación factual, un algoritmo ejecutable o una intervención real, se aplican los criterios de comprobación propios de ese ámbito. La criptografía postcuántica, si se incorpora a la infraestructura, es una línea técnica independiente y no una condición definitoria del metalenguaje artístico.
 
 La obra puede adoptar formas narrativas, audiovisuales, visuales, interactivas y computacionales. No necesita convertirse en una gramática formal cerrada. Su finalidad es ampliar la capacidad expresiva, la imaginación y las perspectivas desde las que comprendemos sistemas complejos.
+
+## Gamificación y autopoetización
+
+El autor gamifica y autopoetiza el universo que construye. La gamificación convierte la exploración, el aprendizaje, las decisiones y la creación empresarial en experiencias lúdicas: misiones, descubrimientos, mapas, desafíos y transformaciones. No se limita a añadir puntos o recompensas a un proceso convencional.
+
+La autopoetización, entendida aquí como término artístico abierto del autor, convierte sus conversaciones, experiencias, pensamientos e intervenciones en materia poética propia. Las metáforas nacen de la interacción entre el generalismo humano, los algoritmos y la realidad vivida. No se exige una definición científica ni se confunde necesariamente con la autopoiesis biológica.
+
+Se forma un ciclo creativo: realidad vivida → conversación → metáfora y juego → imaginación de posibilidades → intervención humana o agéntica → nueva realidad tangible → nueva documentación y expresión artística. El juego y la poesía pueden acompañar operaciones reales sin confundir ficción, hipótesis y hechos comprobados. La participación comercial o financiera sigue siendo voluntaria y diferenciada del juego.
 
 ## Integración pedagógica y audiovisual
 
