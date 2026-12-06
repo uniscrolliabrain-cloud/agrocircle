@@ -1,6 +1,6 @@
 # Intelbestial — Universos empresariales conversacionales y documentación viva
 
-## Iteración 12 — Ecovivero IA: mundo digital primero, materialización opcional
+## Iteración 13 — Westpain: definición central del videojuego
 
 Estado: brainstorm, no compromiso de ejecución ni oferta de inversión.
 
@@ -81,6 +81,12 @@ La experiencia existe sencillamente para pasarlo bien trabajando. El usuario pue
 
 Delfos IA es una manifestación de Intelbestial: gamifica y autopoetiza el trabajo intelectual sin exigir que el usuario adopte ninguna creencia ni participe en la ficción. Biblios IA conserva la utilidad de la biblioteca y los asistentes cuando se prefiere trabajar sin ornamentación narrativa.
 
+## Westpain — definición central del producto
+
+Westpain es un videojuego tipo Los Sims, clon digital de España, de edutainment cómico, con estética de plastilina. El jugador aprende mientras juega y puede convertir lo que hace en el mundo virtual en realidad mediante la IA. Esta definición del autor tiene prioridad sobre interpretaciones anteriores: el videojuego es el producto central, no una mera interfaz de una incubadora ni un canal audiovisual. Su identidad de fanzine digital metamórfico describe su dimensión editorial, cultural y artística.
+
+El sandbox es una experiencia autónoma de entretenimiento y aprendizaje. La materialización real es opcional, explícita y posterior; puede apoyarse en el Ecovivero IA de AgroCircus y las capacidades empresariales de Agntia. No todo lo construido virtualmente es necesariamente viable fuera del juego.
+
 ## Westpain — fanzine digital metamórfico de Agntia
 
 Westpain es el nombre cómico de un fanzine digital metamórfico de edutainment de la marca Agntia. Es una expresión cultural y audiovisual del nivel de edutainment que propone el autor. No se reduce a una academia, un videojuego único o un canal de vídeos. Puede cambiar de formato y registro según la experiencia.
@@ -103,7 +109,7 @@ La representación territorial es una interfaz cultural y económica, no una pre
 
 ## Ecovivero IA de AgroCircus: mundo digital primero
 
-El autor aclara que el Ecovivero IA nace como un mundo digital al estilo de Los Sims, dentro del universo de Westpain. Inicialmente no tiene emplazamiento físico, terreno ni instalaciones reales. Es un entorno de juego, simulación, creatividad y aprendizaje, con estética de plastilina.
+El autor aclara que Westpain en su conjunto es el videojuego al estilo de Los Sims. El Ecovivero IA nace como una experiencia digital dentro de ese universo. Inicialmente no tiene emplazamiento físico, terreno ni instalaciones reales. Es un entorno de juego, simulación, creatividad y aprendizaje, con estética de plastilina.
 
 En el Ecovivero digital se cultiva energía, se fabrican materiales de construcción, se crían y cuidan animales e insectos, se cultivan flores y alimentos, se construyen parques y se organizan barbacoas y otras actividades. También pueden germinar ideas de E-MPRESAS IA. Todas estas actividades son inicialmente virtuales. La diversidad de sistemas permite experimentar con sus relaciones, recursos y dependencias, sin exigir que el jugador emprenda un proyecto real.
 
