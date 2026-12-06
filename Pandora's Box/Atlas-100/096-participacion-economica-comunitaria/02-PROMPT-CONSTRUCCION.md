@@ -1,0 +1,3 @@
+# Prompt — 096-participacion-economica-comunitaria
+
+Lee 01-CONCEPTO.md y el dossier ../../002-INTELBESTIAL-WESTPAIN-DOSSIER.md. Diseña un piloto para: Explorar participación local desde pequeñas aportaciones sin confundir inversión y donación. Define público, propuesta de valor, requisitos, fuentes, arquitectura, presupuesto y métricas. Construye un prototipo reproducible con datos ficticios o autorizados; verifica derechos, permisos, normativa y riesgos. Documenta pruebas, costes, decisiones y criterios de continuación. No publiques, recaudes fondos ni ejecutes acciones reales sin autorización.
