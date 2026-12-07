@@ -2,7 +2,7 @@
 
 > Fuente: `01-CONCEPTO.md`, `FUNDACION.md`, `ONEPAGER.md`, `02-PROMPT-CONSTRUCCION.md`. Simulación sobre `VERTICAL_SLICE_BUNDLE_V1`.
 
-**Idea:** distribuir experiencias educativas y culturales de Agntia internacionalmente con licencias. tratos.
+**Idea:** distribuir experiencias educativas y culturales de Agntia internacionalmente con licencias.
 **Arquetipo:** distribución cultural · **Mercado:** creadores y educadores · **Veredicto:** COMPILABLE HOY.
 
 ## 1. Ficha de tenant

@@ -2,7 +2,7 @@
 
 > Fuente: `01-CONCEPTO.md`, `FUNDACION.md`, `ONEPAGER.md`, `02-PROMPT-CONSTRUCCION.md`. Simulación sobre `VERTICAL_SLICE_BUNDLE_V1`.
 
-**Idea:** adaptar contenidos y software a idiomas y mercados, con control de calidad y contexto. tratos.
+**Idea:** adaptar contenidos y software a idiomas y mercados, con control de calidad y contexto.
 **Arquetipo:** servicios lingüísticos · **Mercado:** empresas digitales · **Veredicto:** COMPILABLE HOY.
 
 ## 1. Ficha de tenant

@@ -2,7 +2,7 @@
 
 > Fuente: `01-CONCEPTO.md`, `FUNDACION.md`, `ONEPAGER.md`, `02-PROMPT-CONSTRUCCION.md`. Simulación sobre `VERTICAL_SLICE_BUNDLE_V1`.
 
-**Idea:** difundir cultura española mediante experiencias digitales guiadas y licencias. tratos.
+**Idea:** difundir cultura española mediante experiencias digitales guiadas y licencias.
 **Arquetipo:** turismo/cultura digital · **Mercado:** audiencias internacionales · **Veredicto:** COMPILABLE HOY.
 
 ## 1. Ficha de tenant

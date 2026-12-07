@@ -2,7 +2,7 @@
 
 > Fuente: `01-CONCEPTO.md`, `FUNDACION.md`, `ONEPAGER.md`, `02-PROMPT-CONSTRUCCION.md`. Simulación sobre `VERTICAL_SLICE_BUNDLE_V1`.
 
-**Idea:** ayudar a empresas europeas a evaluar su implantación en América con plan, costes y socios. tratos.
+**Idea:** ayudar a empresas europeas a evaluar su implantación en América con plan, costes y socios.
 **Arquetipo:** consultoría internacional · **Mercado:** empresas europeas · **Veredicto:** COMPILABLE CON EXTENSIÓN.
 
 ## 1. Ficha de tenant
